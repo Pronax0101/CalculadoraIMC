@@ -1,0 +1,87 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+.container{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container form{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px 0;
+  box-shadow: 4px 4px 4px 4px #EEE;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.container form label{
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+input[type="text"]{
+  padding: 20px 10px;
+  border-radius: 4px;
+  border: none;
+  border-bottom: 2px solid #CCC;
+  margin: 10px 0;
+}
+
+input[type="submit"]{
+  padding: 20px 10px;
+  border-radius: 4px;
+  border: none;
+  background-color: palevioletred;
+  color: #FFFF;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover{
+  background-color: darkcyan;
+  transition: 0.5s;
+}
+
+.areaResultado{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px 0;
+  box-shadow: 4px 4px 4px 4px #EEE;
+  padding: 20px;
+  background-color: #EEE;
+  border-left: 4px solid purple;
+  border-radius: 6px;
+}
+
+#imcArea{
+  color: purple;
+  padding: 10px 0;
+}
+
+#condicaoArea{
+  font-weight: bold;
+  font-size: 18px;
+}
